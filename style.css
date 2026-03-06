@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ffffff;
+    color: #333;
+}
+
+/* Navbar Flexbox */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #000;
+    color: #fff;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo { font-weight: bold; font-style: italic; font-size: 1.4rem; }
+.logo span { color: #0056b3; }
+.nav-links { display: flex; list-style: none; }
+.nav-links li { margin-left: 20px; }
+.nav-links a { color: white; text-decoration: none; font-weight: bold; font-size: 0.8rem; }
+
+/* HERO SECTION - Menggunakan background.jpg */
+.hero-section {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), 
+                url('background.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 { font-size: 3.5rem; letter-spacing: 2px; }
+.hero-content span { color: #0056b3; }
+
+.btn-primary {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 40px;
+    background: #0056b3;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: 0.5s;
+}
+
+/* Styling Tambahan untuk Section About */
+.about-section {
+    padding: 100px 8%;
+    text-align: center;
+    background: #ffffff;
+}
+
+.about-section h2 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.main-p {
+    font-size: 1.2rem;
+    color: #0056b3;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.history-content {
+    max-width: 800px; /* Menjaga agar teks tidak terlalu lebar */
+    margin: 0 auto;   /* Menengahkan blok teks */
+    line-height: 1.8;
+    color: #555;
+    text-align: justify; /* Membuat teks rata kiri-kanan agar terlihat profesional */
+}
+
+.history-content p {
+    margin-bottom: 20px;
+}
+
+/* Responsif untuk teks */
+@media (max-width: 768px) {
+    .history-content {
+        text-align: center; /* Di HP lebih bagus rata tengah */
+        padding: 0 10px;
+    }
+
+/* Efek Hover Zoom Gambar */
+.bike-image {
+    overflow: hidden; /* Agar gambar tidak keluar kotak saat membesar */
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.bike-image img {
+    width: 85%;
+    height: auto;
+    transition: transform 0.4s ease; /* Durasi animasi membesar */
+    cursor: pointer;
+}
+
+/* Saat kursor diarahkan ke gambar */
+.bike-image img:hover {
+    transform: scale(1.1); /* Gambar membesar 10% */
+}
+
+/* Styling Detail Spek, Kelebihan & Kekurangan */
+.specs {
+    margin-top: 15px;
+    text-align: left; /* Rata kiri agar list rapi */
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.pros-cons {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+.pros-cons li {
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.tag {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-right: 5px;
+}
+
+.pro { background-color: #d4edda; color: #155724; } /* Warna Hijau */
+.con { background-color: #f8d7da; color: #721c24; } /* Warna Merah */
+}
+.btn-primary:hover { background: #004494; transform: translateY(-3px); }
+
+/* ABOUT SECTION - Rata Tengah */
+.about-section {
+    padding: 100px 8%;
+    text-align: center;
+    background: #fff;
+}
+
+.about-section h2 { font-size: 2.5rem; margin-bottom: 15px; color: #111; }
+
+/* BIKE CATALOG */
+.services-section { padding: 50px 8%; background: #fcfcfc; }
+.section-title { text-align: center; margin-bottom: 60px; }
+
+.bike-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 70px; /* Jarak antar motor berurutan */
+}
+
+.bike-card {
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+    border-bottom: 5px solid transparent;
+    transition: 0.3s;
+}
+
+/* Memperbesar ukuran foto V1 & V2 */
+.v-large .bike-image img {
+    width: 90%;
+    max-width: 700px; /* Ukuran paling besar */
+}
+
+.bike-image img {
+    width: 85%;
+    height: auto;
+    margin-top: 25px;
+    filter: drop-shadow(0 15px 25px rgba(0,0,0,0.12));
+}
+
+/* Kartu Khusus R15M */
+.r15m-card {
+    border: 2px solid #000676;
+    background: linear-gradient(180deg, #fff 0%, #f0f7ff 100%);
+    border-bottom: 5px solid #0056b3;
+}
+
+.year { color: #0056b3; font-weight: bold; font-size: 0.95rem; text-transform: uppercase; }
+h3 { font-size: 2.2rem; margin: 10px 0; }
+
+/* CONTACT & FOOTER */
+.contact-section { padding: 100px 8%; background: #f4f4f4; }
+.contact-box { max-width: 600px; margin: 0 auto; background: #fff; padding: 45px; border-radius: 15px; }
+.contact-form { display: flex; flex-direction: column; gap: 15px; }
+.contact-form input, .contact-form textarea { padding: 14px; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem; }
+.contact-form button { background: #000; color: #fff; padding: 15px; border: none; font-weight: bold; cursor: pointer; transition: 0.3s; }
+.contact-form button:hover { background: #0056b3; }
+
+.footer { background: #0a0076; color: #888; text-align: center; padding: 40px; font-size: 0.85rem; }
